@@ -299,6 +299,26 @@ the same region again with **REMOVE** still on to restore the slice with its ori
 boundaries. Neighbouring slices stay in place, and you can restore each disabled
 slice individually.
 
+## Precise slice placement and ZERO-X
+
+In **Sampling ▸ SLICE**, turn on the **SLICE** tool and move the crosshair over the
+waveform. The vertical placement guide shows exactly where a click will add a cut.
+Zoom in to place a cut on an individual sample frame.
+
+Turn on **ZERO-X** to snap the guide to a nearby zero crossing. The guide shows the
+snapped position before you click. **ZERO-X** works in all six slicing modes, for
+automatically generated cuts, new cuts you place, and markers you drag. If there is
+no nearby crossing, the cut stays at the requested position.
+
+<figure class="screenshot narrow">
+  <img src="/manual/screenshots/zero-x-crosshair.png" alt="Sampling waveform with ZERO-X enabled. The crosshair is just to the right of the red placement guide, which is aligned with a zero crossing." loading="lazy" />
+  <figcaption>With ZERO-X on, the placement guide shows where the cut will snap before you click.</figcaption>
+</figure>
+
+Turning **ZERO-X** on also snaps eligible existing markers without regenerating the
+slice layout or closing removed gaps. You can undo that adjustment in one step.
+Turning **ZERO-X** off leaves your markers where they are.
+
 ## Metronome
 
 The metronome in Maschine is a simple on/off click. DECKARD's metronome has more sounds and timing options.
